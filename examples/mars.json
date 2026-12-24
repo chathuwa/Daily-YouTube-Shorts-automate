@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-24",
+  "topic": "mars-blue-sunsets",
+  "title": "Why can sunsets on Mars look blue?",
+  "summary": "Follow a ray of sunlight through Martian dust to see why a blue glow can surround the setting Sun.",
+  "why_today": "Local production trial for checking an animated explanation against published observations. No YouTube chart position is claimed.",
+  "global_relevance": "A familiar sunset looks different from another planet. The color can be explained without local context.",
+  "sources": [
+    {
+      "publisher": "NASA Science",
+      "excerpt": "when light from the sun passes through a longer path in the atmosphere than it does at mid-day",
+      "title": "Sunset Sequence in Mars’ Gale Crater",
+      "url": "https://science.nasa.gov/resource/sunset-sequence-in-mars-gale-crater/"
+    },
+    {
+      "publisher": "Applied Optics",
+      "excerpt": "the dominance of near-forward scattering of blue light by dust particles",
+      "title": "Blue moons and Martian sunsets",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24663457/"
+    }
+  ],
+  "scenes": [
+    {
+      "text": "Why can sunsets on Mars look blue?",
+      "label": "A Martian sunset",
+      "keywords": [
+        "Mars"
+      ],
+      "source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "text": "Imagine standing on Mars as the Sun sinks toward the horizon.",
+      "label": "At the horizon",
+      "captions": ["Imagine standing on Mars", "as the Sun sinks", "toward the horizon."],
+      "keywords": [
+        "Sun",
+        "Horizon"
+      ],
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "Sunlight now travels through more dusty air than it does at noon.",
+      "label": "A longer path",
+      "captions": ["Sunlight now travels", "through more dusty air", "than it does at noon."],
+      "keywords": [
+        "Noon",
+        "Sunset"
+      ],
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "Tiny grains of dust scattered red and yellow light over wide angles.",
+      "label": "Red and yellow",
+      "captions": ["Tiny grains of dust", "scattered red and yellow light", "over wide angles."],
+      "keywords": [
+        "Dust",
+        "Wide angles"
+      ],
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "Blue light scatters mostly forward.",
+      "label": "Blue light",
+      "captions": ["Blue light scatters", "mostly forward."],
+      "keywords": [
+        "Dust",
+        "Forward"
+      ],
+      "source_ids": [
+        2
+      ]
+    },
+    {
+      "text": "So you’d see a blue glow right around the setting Sun.",
+      "label": "A blue glow",
+      "captions": ["So you’d see", "a blue glow", "right around the setting Sun."],
+      "keywords": [
+        "Blue glow"
+      ],
+      "source_ids": [
+        1,
+        2
+      ]
+    }
+  ],
+  "review": {
+    "verified": true,
+    "english": true,
+    "original": true,
+    "answers_question": true,
+    "uncertainties": [],
+    "checked_on": "2026-12-24",
+    "notes": "NASA describes the longer sunset path and wider spread of red and yellow. Ehlers and colleagues attribute the glow near the Sun to near-forward scattering of blue light by Martian dust. The scene is a schematic illustration."
+  }
+}

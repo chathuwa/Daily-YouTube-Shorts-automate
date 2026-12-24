@@ -1,0 +1,8 @@
+Pillow>=11,<14
+imageio-ffmpeg>=0.6,<1
+google-auth-oauthlib>=1.2,<2
+requests>=2.32,<3
+urllib3>=2.2,<3
+certifi
+tzdata
+-r requirements-align.txt

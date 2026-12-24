@@ -1,0 +1,15 @@
+.venv/
+.secrets/
+.private/
+.models/
+.cache/
+__pycache__/
+*.py[cod]
+.env*
+client_secret*.json
+token.json
+*.dat
+*.wav
+node_modules/
+data/
+output/
