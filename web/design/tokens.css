@@ -1,0 +1,139 @@
+@font-face { font-family: Inter; src:url('/fonts/inter.woff2') format('woff2'); font-weight:100 900; font-display:swap }
+@font-face { font-family: Manrope; src:url('/fonts/manrope.woff2') format('woff2'); font-weight:200 800; font-display:swap }
+
+:root {
+  color-scheme:light;
+  --paper:#ffffff;
+  --canvas:#f6f7f9;
+  --ink:#151821;
+  --text:#323845;
+  --muted:#616976;
+  --line:#e1e4e9;
+  --hairline:#eaecf0;
+  --edge:#cdd2da;
+  --input:#808792;
+  --tint:#f0f2f5;
+  --active:#e6eaf0;
+  --accent:#de3029;
+  --hot:#c02420;
+  --good:#08744f;
+  --mint:#e4f7ee;
+  --green:#10a56e;
+  --amber:#8c5008;
+  --warm:#fff2db;
+  --cream:#ffead4;
+  --brown:#563325;
+  --youtube:#ed1b24;
+  --stage:#10131a;
+  --veil:rgb(11 17 28 / 54%);
+  --scrim:rgb(6 10 18 / 76%);
+  --glass:rgb(255 255 255 / 95%);
+  --focus:#2058ca;
+  --shadow:0 2px 5px rgb(30 37 54 / 3%), 0 1px 1px rgb(30 37 54 / 2%);
+  --float:0 12px 50px rgb(12 26 42 / 19%);
+  --ring:3px solid var(--focus);
+  --border:1px solid var(--line);
+  --divider:1px solid var(--hairline);
+  --outline:1px solid var(--edge);
+  --base:Inter, 'Segoe UI', sans-serif;
+  --display:Manrope, Inter, sans-serif;
+  --xs:0.75rem;
+  --sm:0.8125rem;
+  --body:0.875rem;
+  --md:0.9375rem;
+  --lg:1rem;
+  --h3:1.125rem;
+  --h2:1.25rem;
+  --headline:1.4375rem;
+  --logo:1.5rem;
+  --h1:2rem;
+  --clock:2.125rem;
+  --regular:450;
+  --medium:510;
+  --strong:590;
+  --bold:695;
+  --heavy:790;
+  --brand-weight:800;
+  --emphasis:2.15;
+  --play-stroke:1.5;
+  --tight:-0.038em;
+  --compact:-0.022em;
+  --normal:-0.012em;
+  --leading:1.5;
+  --short:1.3;
+  --tall:1.65;
+  --s1:0.125rem;
+  --s2:0.25rem;
+  --s3:0.375rem;
+  --s4:0.5rem;
+  --s5:0.625rem;
+  --s6:0.75rem;
+  --s7:0.875rem;
+  --s8:1rem;
+  --s9:1.125rem;
+  --s10:1.25rem;
+  --s11:1.375rem;
+  --s12:1.5rem;
+  --s14:1.75rem;
+  --s16:2rem;
+  --s18:2.25rem;
+  --s20:2.5rem;
+  --s22:2.75rem;
+  --s24:3rem;
+  --s28:3.5rem;
+  --s32:4rem;
+  --s36:4.5rem;
+  --r1:0.3125rem;
+  --r2:0.5625rem;
+  --r3:0.8125rem;
+  --r4:1.125rem;
+  --pill:99rem;
+  --hit:2.625rem;
+  --phone-hit:2.75rem;
+  --icon:1.125rem;
+  --stroke:1.85;
+  --shell:74rem;
+  --sidebar:21.5rem;
+  --grid-min:19rem;
+  --phone-clock:clamp(7rem,33vw,12rem);
+  --phone-stage:clamp(11rem,42dvh,26rem);
+  --rule:1px;
+  --gutter:clamp(var(--s8),4.6vw,var(--s36));
+  --pad:var(--s12);
+  --gap:var(--s12);
+  --schedule-height:8.125rem;
+  --thumb:6.875rem;
+  --hero-ratio:2.62;
+  --dialog:55rem;
+  --small:28rem;
+  --stage-height:44rem;
+  --stage-width:24.75rem;
+  --phone:45rem;
+  --z-pop:5;
+  --z-nav:10;
+  --z-toast:15;
+  --fast:150ms;
+  --normal-speed:220ms;
+  --slow:1.2s;
+  --ease:cubic-bezier(.22,.78,.28,1);
+  --motion:var(--fast) var(--ease);
+  --lift:translateY(calc(-1 * var(--s2)));
+  --press:scale(.975);
+  --hover:scale(1.055);
+}
+@media(max-width:1100px) {
+  :root { --pad:var(--s10); --gap:var(--s9); --gutter:3.5vw; --headline:1.3125rem }
+}
+@media(max-width:900px) {
+  :root { --hero-ratio:2.4; --gap:var(--s8); --gutter:var(--s10); --h1:1.75rem; --hit:var(--phone-hit) }
+}
+@media(max-width:720px) {
+  :root { --gutter:var(--s8); --pad:var(--s8); --hero-ratio:1.9; --headline:1.25rem; --h2:1.125rem;
+    --h1:1.625rem; --thumb:5.5rem; --logo:1.3125rem; --clock:1.875rem; --r4:1rem }
+}
+@media(max-width:375px) {
+  :root { --gutter:var(--s6); --pad:var(--s6); --thumb:4.5rem; --clock:1.6875rem; --headline:1.1875rem }
+}
+@media(prefers-reduced-motion:reduce) {
+  :root { --fast:0s; --normal-speed:0s; --slow:0s; --lift:none; --hover:none; --press:none }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shortflow Studio</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/design/tokens.css">
+  <link rel="stylesheet" href="/design/kit.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <a href="#content" class="skip">Skip to content</a>
+  <header><div class="wrap bar">
+    <a href="#overview" class="brand" aria-label="Shortflow home"><img src="/assets/mark.svg" alt="">Shortflow</a>
+    <nav aria-label="Studio"></nav>
+    <div class="tools"></div>
+  </div></header>
+  <div id="offline" class="wrap" role="alert"></div>
+  <main class="wrap" tabindex="-1" id="content">
+    <div role="status" class="loading"><span class="sr">Loading studio…</span><div></div><div></div><div></div></div>
+    <noscript>Enable JavaScript to use this local studio.</noscript>
+  </main>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div role="status" class="notice"></div>
+</body>
+</html>

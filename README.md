@@ -2,6 +2,12 @@
 
 One local English explainer per Sri Lanka calendar day, with a separate private-test workflow. The installed Windows task starts at **6 PM Sri Lanka time**. The initial mode is **draft**. With YouTube disconnected, the pipeline writes local files only. It uses internet access for public charts, research, Codex, Sound and review.
 
+## Open Shortflow
+
+Double-click [Open Shortflow.cmd](Open%20Shortflow.cmd) in the project folder. It opens [http://127.0.0.1:8765](http://127.0.0.1:8765) on this computer and reuses the running dashboard. Play local videos, browse story sources, download files, pause production or edit the daily start time. The dashboard uses the existing Python environment with no additional runtime dependencies.
+
+Closing the tab leaves the dashboard running. To stop it, open Task Manager → Details, enable the **Command line** column and end only the `pythonw.exe` process running `-m shorts.dashboard`. For a foreground session, run `.\.venv\Scripts\python.exe -m shorts.dashboard` in PowerShell and press Ctrl+C to stop it. The Windows daily task runs independently of the dashboard.
+
 ## Open a Short
 
 Look in `output/YYYY-MM-DD/`. Open `short.mp4` for the subtitled video. `captions.srt` is a separate English subtitle file and `cover.png` is a frame from the opening question. `upload.json` contains the title, description and links. `story.json` records why the story was chosen and which sources support each scene. `proof.jpg` shows one compressed frame per subtitle.
